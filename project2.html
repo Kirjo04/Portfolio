@@ -77,7 +77,7 @@
 
 
     <!-- PROJECT OVERVIEW -->
-    <section class="project-section project_overview">
+    <section class="project_overview">
 
         <div class="overview_section">
             <h2>Overview</h2>
@@ -94,12 +94,42 @@
                 We used FigJam until our wireframe was completed, and then we moved into a Figma Design file.
 
             </p>
+
+            <div class="ToC">
+                <h2>Table of Contents</h2>
+
+                <ul class="list">
+                    <a href="#research">
+                        <li>Research</li>
+                    </a>
+                    <a href="#modeling">
+                        <li>Modeling</li>
+                    </a>
+                </ul>
+
+                <ul class="list sub_point">
+                    <a href="#personas">
+                        <li>Creating Personas</li>
+                    </a>
+                    <a href="#context_scenarios">
+                        <li>Context Scenarios</li>
+                    </a>
+                </ul>
+
+                <ul class="list">
+                    <a href="#requirements">
+                        <li>Requirements</li>
+                    </a>
+                    <a href="#frameworks">
+                        <li>Frameworks</li>
+                    </a>
+                </ul>
+            </div>
         </div>
 
         <div class="figma_embed">
             <iframe
-                src="https://embed.figma.com/proto/PtGKzbtQB4gM22nBzv3pjn/Team-Jones---Final-Project?node-id=1554-9503&page-id=2%3A2&starting-point-node-id=1554%3A9503&embed-host=share&footer=false"
-                allowfullscreen></iframe>
+                src="https://embed.figma.com/proto/PtGKzbtQB4gM22nBzv3pjn/Team-Jones---Final-Project?node-id=1554-9503&page-id=2%3A2&starting-point-node-id=1554%3A9503&embed-host=share&footer=false"></iframe>
         </div>
 
     </section>
@@ -107,44 +137,54 @@
 
 
     <!-- PROCESS -->
-    <section class="project-section">
+    <section class="project_section">
 
         <!-- RESEARCH -->
-        <div class="research">
+        <div class="research" id="research">
             <h2>Research Phase</h2>
 
             <p>
-                Our first task was to simulate a Kickoff Meeting where we defined the problem and our solution in the
-                problem statement:
+                Our first task was to simulate a kickoff meeting where we defined the problem and our solution in the
+                problem statement. There are 3 parts that the problem statement addresses:
             </p>
 
-            <blockquote>
-                <i>
-                    The current state of the wellness and stress-relief industry has focused primarily on streak
-                    mechanics,
-                    collectible rewards, and guilt-driven notifications. What existing products/services fail to address
-                    is
-                    the user’s actual mental state. Many current solutions overstimulate users through gamification,
-                    creating
-                    anxiety over potentially disappointing a virtual pet/plant, or losing out on something. Our
-                    product/service will address this gap by providing relaxation without the pressure, competition, or
-                    over-stimulation found in current solutions.
-                </i>
-            </blockquote>
+            <ul class="list">
+                <li><b>Current State (of the industry)</b> - The current state of the wellness and stress-relief
+                    industry has <mark>focused primarily on streak
+                        mechanics, collectible rewards, and guilt-driven notifications</mark>.
+                </li>
+                <li>
+                    <b>Failure of Existing Products</b> - What existing products/services fail to address is the
+                    <mark>user's actual mental state</mark>. Many current solutions overstimulate users through
+                    gamification,
+                    creating anxiety over potentially disappointing a virtual pet/plant, or losing out on something.
+                </li>
+                <li>
+                    <b>Our Solution</b> - Our product/service will address this gap by providing <mark>relaxation
+                        without the
+                        pressure, competition, or over-stimulation</mark> found in current solutions.
+                </li>
+
+
+            </ul>
 
             <p>
                 After completing our simulated kickoff meeting, we completed:
-                <ul>
-                    <li>a literature review - found 5 sources, one each, and wrote a summary of the source, and a relevance of how
-                        the source related to our industry
-                    </li>
-                    <li>a competitive audit - found 3 competitor apps, used them, and documented positives and negatives of their user experience</li>
-                    <li>user interviews - interviewed 5 people to gather data on their experience with stress</li>
-                </ul>
-            
             </p>
 
-            <p><b>Our Interview Questions:</b></p>
+            <ul class="list">
+                <li><b>a literature review</b> - found 5 sources, one each, and wrote a summary of the source, and a
+                    relevance
+                    of how
+                    the source related to our industry
+                </li>
+                <li><b>a competitive audit</b> - found 3 competitor apps, used them, and documented positives and
+                    negatives of
+                    their user experience</li>
+                <li><b>user interviews</b> - interviewed 5 people to gather data on their experience with stress</li>
+            </ul>
+
+            <h3>Our Interview Questions</h3>
 
             <div class="process">
                 <img src="project_images/questions.png" class="questions" alt="Interview questions">
@@ -164,15 +204,16 @@
 
 
         <!-- MODELING -->
-        <div class="modeling">
+        <div class="modeling" id="modeling">
             <h2>Modeling Phase</h2>
 
+            <h3 id="personas">Creating Personas</h3>
             <p>
                 Using the affinity map categories, we created a list of behavior variables that could be put on a
                 continuum.
             </p>
 
-            <ol>
+            <ol class="list">
                 <li>Level of Stress (low -- high)</li>
                 <li>Stress Management? (does nothing -- has a plan for destressing)</li>
                 <li>How structured is their routine? (no structure -- very organized)</li>
@@ -215,12 +256,8 @@
                 <img src="project_images/sp.png" alt="Secondary persona">
             </div>
 
-            <p>
-                Our personas are what users lives looked like before our app.
-            </p>
-
             <!-- CONTEXT SCENARIOS -->
-            <div class="context_scenarios">
+            <div class="context_scenarios" id="context_scenarios">
                 <h3>Context Scenarios</h3>
 
                 <p>
@@ -229,12 +266,18 @@
                 </p>
 
                 <img src="project_images/context scenarios.png" alt="Context scenarios">
+
+                <p>
+                    Key Idea: <mark>Personas are what users lives look like without the app.</mark> However, <mark>context scenarios
+                        are what users lives would look like with the app.
+                    </mark>
+                </p>
             </div>
         </div>
 
 
         <!-- REQUIREMENTS -->
-        <div class="requirements">
+        <div class="requirements" id="requirements">
             <h2>Requirements Phase</h2>
 
             <p>
@@ -246,14 +289,13 @@
             <p>
                 Next, we created a list of persona expectations categorized into data needs and functional needs. We had
                 trouble at first figuring out what data needs were vs functional needs, but after having the professor
-                explain it to us we finally understood that data needs are the raw data that an app requires.
+                explain it to us we finally understood that <mark>data needs are the raw data that an app requires</mark>, 
+                while <mark>functional needs are what the app does with the raw data</mark>.
             </p>
 
             <p>
-                For instance, device date and time, contacts access are all data needs because that is raw data that the
-                app needs access to. Functional needs are what the app does with the raw data. A way to input things is
-                a
-                functional need.
+                For instance, tasks and journal entries are data needs because that is raw data. A functional need is a way to organize
+                tasks, or a way to input journal entries.
             </p>
 
             <img src="project_images/expectations.png" alt="Persona expectations">
@@ -277,12 +319,12 @@
                 requirements.
             </p>
 
-            <img src="project_images/requirements.png" style="width: 100%;" alt="Requirements">
+            <img src="project_images/requirements.png" alt="Requirements">
         </div>
 
 
         <!-- FRAMEWORKS & DESIGN -->
-        <div class="frameworks">
+        <div class="frameworks" id="frameworks">
             <h2>Frameworks & Design</h2>
 
             <p>
@@ -293,8 +335,9 @@
             <img src="project_images/wireframe.png" alt="Low-fidelity wireframe">
 
             <p>
-                We moved into a design file on Figma which our team leader set up. We each had our own sandbox page,
-                which is where we designed our pages before moving them onto the final design page.
+                Once our wireframe was complete, we moved into a design file on Figma which our team leader set up. 
+                We each had our own sandbox page, which is where we designed our pages before moving them 
+                onto the final design page.
             </p>
 
             <p>
