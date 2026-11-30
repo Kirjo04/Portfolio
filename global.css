@@ -459,16 +459,421 @@ mark{
     color: rgb(19, 222, 12);
 }
 
-
-/* TABLET */
-@media (max-width: 900px) {
-
-
-}
-
-
-/* MOBILE */
+/* Mobile */
 @media (max-width: 600px) {
 
-    
+    /* NAVBAR */
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px 20px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .nav-links {
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    /* HOMEPAGE HERO */
+    .hero {
+        padding: 45px 20px;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    /* GENERAL HEADINGS */
+    h2 {
+        font-size: 26px;
+    }
+
+    /* PROJECTS */
+    .projects {
+        padding: 35px 20px;
+    }
+
+    .projects > h2 {
+        margin-bottom: 25px;
+    }
+
+    .project-row {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .project-card {
+        padding: 1rem;
+    }
+
+    .project-card img {
+        aspect-ratio: 4/3;
+        object-fit: contain;
+    }
+
+    .project-card-content h3 {
+        font-size: 20px;
+    }
+
+    /* ABOUT */
+    .about {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 35px 25px;
+        text-align: center;
+    }
+
+    .about_me {
+        width: 100%;
+    }
+
+    .about_img {
+        width: 70%;
+    }
+
+    .about_img img {
+        width: 85%;
+    }
+
+    /* CONTACT */
+    .contact {
+        padding: 40px 20px;
+    }
+
+    .contact p {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    /* PROJECT HERO */
+    .project-hero {
+        padding: 40px 20px;
+    }
+
+    .project-hero h1 {
+        font-size: 34px;
+    }
+
+    /* PROJECT DETAILS */
+    .project-details {
+        padding: 35px 20px;
+    }
+
+    .details-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .btn {
+        align-self: center;
+    }
+
+    /* PROJECT CONTENT */
+    .project-section {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .research,
+    .modeling,
+    .requirements,
+    .frameworks {
+        padding: 20px;
+    }
+
+    .list {
+        margin: 0 1.5rem;
+        width: auto;
+    }
+
+    /* PROJECT IMAGES */
+    .process {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .process img,
+    .context_scenarios img,
+    .requirements img,
+    .frameworks img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .personas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .personas img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .image-row {
+        justify-content: center;
+    }
+
+    .image-row img {
+        max-width: 48%;
+    }
+
+    .figma_embed {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* FINAL RESULT */
+    .final_result {
+        padding: 20px;
+    }
+
+    .display_video {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* BACK LINK */
+    .back-link {
+        padding: 35px 20px;
+    }
+
+    footer {
+        padding: 20px;
+    }
+}
+
+/*Tablet*/
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    /* NAVBAR */
+    .navbar {
+        padding: 20px 35px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    /* HERO */
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    /* PROJECTS */
+    .projects {
+        padding: 35px;
+    }
+
+    .project-row {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .project-card {
+        padding: 1.2rem;
+    }
+
+    /* ABOUT */
+    .about {
+        padding: 35px;
+        gap: 25px;
+    }
+
+    .about_me {
+        width: 60%;
+    }
+
+    .about_img {
+        width: 35%;
+    }
+
+    .about_img img {
+        width: 100%;
+    }
+
+    /* PROJECT HERO */
+    .project-hero {
+        padding: 50px 30px;
+    }
+
+    /* PROJECT DETAILS */
+    .project-details {
+        padding: 45px 30px;
+    }
+
+    .details-row {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    /* PROJECT CONTENT */
+    .project-section {
+        padding: 25px 35px;
+    }
+
+    .research,
+    .modeling,
+    .requirements,
+    .frameworks {
+        padding: 24px 35px;
+    }
+
+    .process img,
+    .context_scenarios img,
+    .requirements img,
+    .frameworks img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .personas {
+        flex-wrap: wrap;
+    }
+
+    .personas img {
+        width: calc(50% - 1rem);
+    }
+
+    .image-row img {
+        max-width: 32%;
+    }
+
+    .figma_embed {
+        max-width: 450px;
+    }
+
+    /* FINAL RESULT */
+    .final_result {
+        padding: 35px;
+    }
+
+    .display_video {
+        max-width: 100%;
+    }
+}
+
+/*Larger Monitors*/
+
+@media (min-width: 1600px) {
+
+    /* NAVBAR */
+    .navbar {
+        padding: 25px 8%;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        gap: 40px;
+    }
+
+    /* HERO */
+    .hero {
+        padding: 85px 40px;
+    }
+
+    .hero h2 {
+        font-size: 56px;
+    }
+
+    .hero p {
+        font-size: 22px;
+    }
+
+    /* PROJECTS */
+    .projects {
+        padding: 60px 8%;
+    }
+
+    .project-row {
+        max-width: 1600px;
+        gap: 3rem;
+    }
+
+    .project-card {
+        padding: 2rem;
+    }
+
+    .project-card-content h3 {
+        font-size: 26px;
+    }
+
+    .project-card-content p {
+        font-size: 16px;
+    }
+
+    /* ABOUT */
+    .about {
+        padding: 60px 12%;
+        gap: 5rem;
+    }
+
+    .about_me {
+        max-width: 700px;
+    }
+
+    .about_img {
+        max-width: 400px;
+    }
+
+    /* PROJECT HERO */
+    .project-hero {
+        padding: 85px;
+    }
+
+    .project-hero h1 {
+        font-size: 56px;
+    }
+
+    /* PROJECT DETAILS */
+    .project-details {
+        padding: 70px 10%;
+    }
+
+    .details-row {
+        max-width: 1400px;
+        gap: 50px;
+    }
+
+    /* PROJECT CONTENT */
+    .project-section {
+        max-width: 1250px;
+        margin: auto;
+    }
+
+    .process img,
+    .context_scenarios img,
+    .requirements img,
+    .frameworks img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .personas img {
+        max-width: 48%;
+    }
+
+    /* FINAL RESULT */
+    .final_result {
+        max-width: 1300px;
+    }
 }
