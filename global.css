@@ -272,7 +272,7 @@ footer {
 .overview_section {
     display: flex;
     flex-direction: column;
-    max-width: 50%;
+    width: 50%;
 
 }
 
@@ -588,6 +588,14 @@ mark{
         gap: 12px;
     }
 
+    .project_overview{
+        flex-direction: column;
+    }
+
+    .overview_section{
+        width: 100%;
+    }
+
     .research,
     .modeling,
     .requirements,
@@ -659,7 +667,7 @@ mark{
 
 /*Tablet*/
 
-@media (min-width: 601px) and (max-width: 1024px) {
+@media (min-width: 950px) and (max-width: 1024px) {
 
     /* NAVBAR */
     .navbar {
@@ -681,9 +689,7 @@ mark{
     }
 
     .project-row {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 25px;
+        justify-content: center;
     }
 
     .project-card {
@@ -767,6 +773,54 @@ mark{
     .display_video {
         max-width: 100%;
     }
+}
+
+/* Small tablet */
+@media (min-width: 601px) and (max-width: 930px) {
+
+    .project_overview{
+        flex-direction: column;
+    }
+
+    .overview_section{
+        width: 100%;
+    }
+
+    .project-row {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .project-row > a {
+        width: 85%;
+    }
+
+    .project-card {
+        padding: 2rem;
+        gap: 1.5rem;
+        align-items: center;
+    }
+
+    .project-card img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+    }
+
+    .project-card-content h3 {
+        font-size: 24px;
+    }
+
+    .project-card-content p {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .project-link {
+        font-size: 16px;
+    }
+
 }
 
 /*Larger Monitors*/
