@@ -88,20 +88,24 @@
                 <h2>Table of Contents</h2>
 
                 <ul class="list">
-                    <a href="">
+                    <a href="#background">
                         <li>Background & Purpose</li>
                     </a>
 
-                    <a href="">
+                    <a href="#testing">
                         <li>Participant Demographics & Testing</li>
                     </a>
 
-                    <a href="">
+                    <a href="#results">
                         <li>Results</li>
                     </a>
 
-                    <a href="">
+                    <a href="#findings">
                         <li>Findings</li>
+                    </a>
+
+                    <a href="#conc">
+                        <li>Conclusion</li>
                     </a>
                 </ul>
 
@@ -113,7 +117,7 @@
     <!-- PROCESS -->
     <section class="project-section">
 
-        <div class="background">
+        <div class="background" id="background">
             <h2>Background & Purpose</h2>
 
             <p>
@@ -167,7 +171,7 @@
             </ul>
         </div>
 
-        <div class="testing">
+        <div class="testing" id="testing">
             <h2>Participant Demographics & Testing</h2>
 
             <p>The majority of Goodreads users are females under 35, so we creatied a screening survey to find females
@@ -220,13 +224,8 @@
 
             <img src="project_images/SUS.png" alt="SUS survey">
 
-            <p>To calculate the SUS score, you take the odd numbered questions and do: rating - 1, then take the even
-                numbered
-                questions and do: 5 - rating. Then, you sum the converted numbers and multiply by 2.5. Once you have an
-                SUS score
-                for each participant, you average the final score for each participant. We used a Google sheets created
-                by UXTweaks
-                (https://blog.uxtweak.com/system-usability-scale/) to calculate our SUS score, which was 63.
+            <p class="SUS">To calculate the SUS score, we used a Google sheets created
+                by UXTweaks (<a href="https://blog.uxtweak.com/system-usability-scale/" target="_blank">linked here</a>) to calculate our SUS score.
             </p>
 
             <p>
@@ -240,7 +239,7 @@
             </p>
         </div>
 
-        <div class="results">
+        <div class="results" id="results">
             <h2>Results</h2>
 
             <div class="metric_img">
@@ -250,8 +249,8 @@
 
             <p>
                 Most of our users successfully completed the tasks; the only failures came from P4 and P5. <mark>P4
-                    failed
-                    tasks 1 and 2</mark> by selecting a book commentary on the correct book and then found its reviews.
+                failed
+                tasks 1 and 2</mark> by selecting a book commentary on the correct book and then found its reviews.
                 The system wasn't at fault,
                 though, because she simply didn't read to make sure it was the right book. <mark>P5 failed task 3</mark>
                 by giving up. She could not
@@ -330,7 +329,7 @@
 
         </div>
 
-        <div class="findings">
+        <div class="findings" id="findings">
             <h2>Findings</h2>
 
             <h3>Problem 1: Non-Functional Search Bar</h3>
@@ -476,7 +475,7 @@
             </p>
         </div>
 
-        <div class="conc">
+        <div class="conc" id="conc">
 
             <h2>Conclusion</h2>
 

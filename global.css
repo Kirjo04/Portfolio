@@ -469,6 +469,13 @@ mark{
     width: 70%;
 }
 
+.SUS a{
+    color: blue;
+}
+.SUS a:hover{
+    color: white;
+}
+
 
 /* BACK LINK */
 .back-link {
